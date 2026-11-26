@@ -31,6 +31,8 @@ dolphin
 ffmpegthumbs
 gthumb
 tumbler
+gnome-keyring
+proton-vpn-cli
 fastfetch
 dunst
 git

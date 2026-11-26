@@ -27,6 +27,7 @@
         "modules": [
             "group/volume",
             "battery",
+            "custom/vpn",
             "network",
             "custom/power"
         ]
@@ -73,6 +74,7 @@
         }
     },
     "network": {
+        "interface": "wlan0",
         "format": "{ifname}",
         "format-wifi": "{icon}",
         "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
@@ -83,7 +85,16 @@
         "tooltip-format-ethernet": "{ifname} ",
         "tooltip-format-disconnected": "Disconnected",
         "max-length": 50,
-        "on-click": "networkmanager_dmenu"
+        "on-click": "networkmanager_dmenu",
+        "on-click-right": "sh -c 'if protonvpn status | grep -q \"Status: Connected\"; then protonvpn disconnect; else protonvpn connect; fi'"
+    },
+    "custom/vpn": {
+        "exec": "~/.config/waybar/scripts/vpn.sh",
+        "return-type": "json",
+        "interval": 3,
+        "hide-empty-text": true,
+        "tooltip": true,
+        "on-click": "protonvpn disconnect"
     },
     "group/volume": {
         "orientation": "inherit",

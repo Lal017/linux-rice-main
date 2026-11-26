@@ -162,6 +162,7 @@ window#waybar {
 
 #battery,
 #network,
+#custom-vpn,
 #custom-power{
     font-size: 18px;
     min-width: 15px;
@@ -170,7 +171,8 @@ window#waybar {
 
 #toolbar:hover #battery:hover,
 #toolbar:hover #network:hover,
-#toolbar:hover #custom-power:hover{
+#toolbar:hover box:hover > #custom-vpn,
+#toolbar:hover box:hover > #custom-power {
     font-size: 25px;
     min-width: 25px;
     color: rgb(66, 116, 255);

@@ -4,4 +4,5 @@ vscodium-bin
 zen-browser-bin
 wlogout
 makemkv
+tty-clock
 otf-bebas-neue-git

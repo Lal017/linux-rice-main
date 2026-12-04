@@ -54,6 +54,8 @@ zip
 grim
 slurp
 gimp
+cmatrix
+btop
 mkvtoolnix-cli
 mkvtoolnix-gui
 playerctl

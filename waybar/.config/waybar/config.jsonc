@@ -166,6 +166,7 @@
             "icon-size":20,
             "tooltip-format": "{title}",
             "on-click": "activate",
-            "all-outputs": true
+            "all-outputs": true,
+            "sort-by-app-id": true
         }
 }

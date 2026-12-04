@@ -165,6 +165,7 @@
             "format": "{icon}",
             "icon-size":20,
             "tooltip-format": "{title}",
-            "on-click": "activate"
+            "on-click": "activate",
+            "all-outputs": true
         }
 }

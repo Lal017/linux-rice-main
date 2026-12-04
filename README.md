@@ -26,4 +26,3 @@ Personal Arch Linux + Hyprland dotfiles, managed with GNU Stow.
 # ToDo
 
 - add update script?
-- configure waybar for two monitors (once you get one XD)
